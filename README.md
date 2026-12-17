@@ -1,4 +1,4 @@
-# AI Knowledge Assistant
+# task 1 llm app
 
 A simple chat app that answers intern questions in plain English. It uses the Google Gemini API and a Streamlit web page.
 
